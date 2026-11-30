@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Authentication</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <p>WEB DESIGNING LAB · EXPERIMENT 9</p>
+        <h1>User Authentication</h1>
+        <p>Create an account or log in securely.</p>
+    </header>
+
+    <main>
+        <section class="auth-container">
+
+            <div class="card">
+                <h2>Create Account</h2>
+                <p>Register as a new user</p>
+
+                <form id="registerForm">
+                    <input type="text" id="registerName" placeholder="Full Name" required>
+                    <input type="email" id="registerEmail" placeholder="Email Address" required>
+                    <input type="password" id="registerPassword" placeholder="Password" required>
+                    <button type="submit">Register</button>
+                </form>
+
+                <p id="registerMessage"></p>
+            </div>
+
+            <div class="card">
+                <h2>Welcome Back</h2>
+                <p>Login to your account</p>
+
+                <form id="loginForm">
+                    <input type="email" id="loginEmail" placeholder="Email Address" required>
+                    <input type="password" id="loginPassword" placeholder="Password" required>
+                    <button type="submit">Login</button>
+                </form>
+
+                <p id="loginMessage"></p>
+            </div>
+
+        </section>
+
+        <section class="card profile-card" id="profileSection" hidden>
+            <h2>Welcome!</h2>
+            <p id="profileMessage">You are logged in successfully.</p>
+            <button id="logoutButton">Logout</button>
+        </section>
+    </main>
+
+    <footer>
+        Node.js · Express.js · MongoDB · bcryptjs · JSON Web Token
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
