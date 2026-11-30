@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sreyanyaa's Feedback App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="box">
+        <h1>Share Your Feedback</h1>
+        <p class="intro">Experiment 10 - Dynamic Web Application</p>
+        <p class="author">Created by Sreyanyaa Singh</p>
+
+        <form id="feedbackForm">
+            <label for="name">Your Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required
+            >
+
+            <label for="message">Your Feedback</label>
+            <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write your feedback here"
+                required
+            ></textarea>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+
+        <p id="result" aria-live="polite"></p>
+
+        <div class="links">
+            <a href="/health" target="_blank">Check Server Health</a>
+            <a href="/feedback" target="_blank">View Submitted Feedback (JSON)</a>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
